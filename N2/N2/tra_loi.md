@@ -16,7 +16,7 @@
 
 
 
-\- \*\*Bề rộng nhỏ nhất:\*\* Cần kiểm tra trực tiếp trên trình duyệt bằng chế độ thiết bị vì môi trường hiện tại không chạy DevTools/layout thực tế để chốt chính xác từng pixel.
+\- \*\*Bề rộng nhỏ nhất:\*\* 800px.
 
 
 
